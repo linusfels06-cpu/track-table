@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import Map from './pages/Map';
 import Restaurants from './pages/Restaurants';
 import WeeklyPlan from './pages/WeeklyPlan';
+import AdminSeed from './pages/AdminSeed';
 import __Layout from './Layout.jsx';
 
 
@@ -18,6 +19,7 @@ export const PAGES = {
     "Map": Map,
     "Restaurants": Restaurants,
     "WeeklyPlan": WeeklyPlan,
+    "AdminSeed": AdminSeed,
 }
 
 export const pagesConfig = {
